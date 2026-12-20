@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Praktikum 5 - Formulir HTML</title>
+
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+    <h1>Praktikum 5: Formulir Pendaftaran Praktikum</h1>
+
+    <form action="#" method="post">
+
+        <p>
+            <label for="nim">NIM:</label><br>
+            <input type="text" id="nim" name="nim" required>
+        </p>
+
+        <p>
+            <label for="nama">Nama Lengkap:</label><br>
+            <input type="text" id="nama" name="nama" required>
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="hp">Nomor HP:</label><br>
+            <input type="tel" id="hp" name="hp" required>
+        </p>
+
+        <p>
+            <label for="kelas">Kelas:</label><br>
+            <select id="kelas" name="kelas">
+                <option value="3A">3A</option>
+                <option value="3B" selected>3B</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Bahasa Pemrograman yang Dikuasai</legend>
+
+            <label>
+                <input type="checkbox" name="skill" value="html">
+                HTML
+            </label>
+
+            <label>
+                <input type="checkbox" name="skill" value="css">
+                CSS
+            </label>
+
+            <label>
+                <input type="checkbox" name="skill" value="js">
+                JavaScript
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Jenis Kelamin</legend>
+
+            <label>
+                <input type="radio" name="gender" value="perempuan" required>
+                Perempuan
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="laki-laki">
+                Laki-laki
+            </label>
+        </fieldset>
+
+        <p>
+            <button type="submit">Kirim Formulir</button>
+            <button type="reset">Atur Ulang</button>
+        </p>
+
+    </form>
+
+</body>
+</html>

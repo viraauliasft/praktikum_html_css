@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Praktikum 2 - Teks, Link, dan Gambar</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 16px;
+        }
+
+        h1 {
+            color: #14532d;
+        }
+
+        a {
+            color: #14532d;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background-color: #e6f4ea;
+            text-decoration: none;
+        }
+
+        code {
+            background-color: #eef2f7;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        figure {
+            margin: 24px 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            color: #555555;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        blockquote {
+            border-left: 4px solid #14532d;
+            background-color: #f4f6f8;
+            margin: 24px 0;
+            padding: 8px 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Praktikum 2: Teks, Link, dan Gambar</h1>
+
+    <h2>Daftar Isi</h2>
+
+    <ul>
+        <li><a href="#gambar">Gambar pada Halaman</a></li>
+        <li><a href="#kutipan">Kutipan HTML</a></li>
+    </ul>
+
+    <p>
+        Kunjungi situs
+        <a href="https://developer.mozilla.org"
+        target="_blank" rel="noopener">
+        MDN Web Docs</a>
+        untuk referensi HTML. Link eksternal terbuka di tab baru
+        karena menggunakan atribut
+        <code>target="_blank"</code>.
+    </p>
+
+    <p>
+        Kembali ke
+        <a href="01-struktur-dasar.html">Praktikum 1</a>
+        (link relatif dalam folder yang sama).
+    </p>
+
+    <h2 id="gambar">Gambar pada Halaman</h2>
+
+    <figure>
+        <img src="https://picsum.photos/seed/htmlcss/800/450"
+        alt="Ilustrasi gambar contoh dari picsum.photos"
+        width="800" height="450">
+
+        <figcaption>
+            Gambar 2.1 Contoh penggunaan elemen img dan figure.
+        </figcaption>
+    </figure>
+
+    <h2 id="kutipan">Kutipan HTML</h2>
+
+    <blockquote>
+        "HTML adalah bahasa markup standar untuk membuat halaman web."
+        <cite>— MDN Web Docs</cite>
+    </blockquote>
+
+</body>
+</html>

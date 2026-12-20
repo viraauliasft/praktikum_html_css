@@ -1,0 +1,65 @@
+/* Praktikum 4 - CSS Dasar */
+
+/* Selector elemen */
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #222222;
+    background-color: #f4f6f8;
+}
+
+/* Selector class untuk header */
+.site-header {
+    background-color: #14532d;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Tampilan tagline */
+.tagline {
+    font-style: italic;
+    margin-top: 4px;
+}
+
+/* Flexbox */
+.container {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Box Model */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    padding: 16px 20px;
+    flex: 1 1 260px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Kombinasi class */
+.card.highlight {
+    border-top: 4px solid #14532d;
+    background-color: #fff2cc;
+}
+
+/* Selector keturunan */
+.card h2 {
+    margin-top: 0;
+    color: #14532d;
+}
+
+/* Pseudo-class */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 12px;
+    color: #666666;
+}
